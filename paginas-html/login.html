@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArtConcept</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <link rel="stylesheet" href="../styles/style-login/style.css">
+    
+</head>
+<body>
+
+    <header class="header">
+        <section class="header__top">
+
+            <a href="../index.html"> <img class="header__top-logo" src="../assets/logoArtConcept.png" alt="logoArtConcept"></a>  
+
+            <form class="header__top-search">
+                <input class="header__top-search-input" type="text" id="search-input" placeholder="                 O que você está procurando?">
+                <button class="header__top-search-botao" type="submit">
+                    <img class="header__top-search-lupa" src="../assets/search.png" alt="search">
+                </button>
+            </form>
+
+            <div class="header__top-loginCadastro-Container">
+                <img class="header__top-login-img" src="../assets/login.png" alt="login">
+                <div class="header__top-loginCadastro">
+                    <a class="header__top-login" href="../paginas-html/login.html">Login<br></a>
+                    <a class="header__top-cadastro" href="../paginas-html/cadastro.html">Cadastrar-se</a>
+                </div>
+            </div>
+            
+            <div class="header__top-carrinhoContainer">
+                <img class="header__top-carrinho-img" src="../assets/carrinho.jpg" alt="carrinho">
+                <div class="header__top-carrinho-conteudo">
+                    <a class="header__top-carrinho" href="">Carrinho</a>
+                    <p class="header__top-carrinho-valor">R$0,00</p>
+                </div>
+            </div>
+            
+            
+        </section>
+
+        <hr class="header__line">
+
+        <section class="header__low">       
+
+             <div class="header__low-menu">
+                <a class="header__low-menu-conteudo" href="../index.html">Início</a>
+                <a class="header__low-menu-conteudo" href="../paginas-html/sobre.html">Sobre</a>
+                <a class="header__low-menu-conteudo" href="../paginas-html/contato.html">Contato</a>
+                <a class="header__low-menu-conteudo" href="../paginas-html/destaques.html">Destaques</a>
+                <a class="header__low-menu-conteudo" href="../paginas-html/destaques.html">Promoções</a>
+                <a class="header__low-menu-conteudo" href="../paginas-html/camisetaDeTime.html">Camisetas de time</a>
+                <a class="header__low-menu-conteudo" href="../paginas-html/oversized.html">Oversized</a>
+                <a class="header__low-menu-conteudo" href="../paginas-html/conjuntos.html">Conjuntos</a>
+                <a class="header__low-menu-conteudo" href="../paginas-html/shorts.html">Shorts</a>
+                
+             </div>
+        </section>
+    </header>
+
+    <section class="login">
+        <div class="login_box">
+
+            <div class="login_info">
+                <h1 class="login_title">FAÇA LOGIN</h1>
+                <p class="login_subtitle">ENTRE COM SEUS DADOS</p>
+            </div>
+
+            <div class="login_inputs">
+                <div class="login_login">
+                    <img src="../assets/loginPNG.png" alt="login" class="login_img">
+                    <input type="text" placeholder="NOME" class="login_login-input">
+                </div>
+
+                <div class="login_senha">
+                    <img src="../assets/senha.png" alt="login" class="login_img">
+                    <input type="text" placeholder="SENHA" class="login_senha-input">
+                </div>
+            </div>
+
+            <button class="login_botao">ENTRAR</button>
+
+            <a href="cadastro.html" class="cadastrar">Cadastre-se</a>
+
+        </div>
+    </section>
+
+    </section>
+
+    <footer class="footer">
+        <div class="footer__left">
+            <a class="footer__logo" href="#"><img class="footer__logo-img" src="../assets/logoArtConcept.png" alt="logoArtConcept"></a>
+        </div>
+
+        <div class="footer__middle">
+            <div class="footer__middle-top">
+                <h1 class="footer__middle-top-clientes">CLIENTES</h1>
+                <h1 class="footer__middle-top-feedbacks">FEEDBACKS</h1>
+            </div>
+
+            <div class="footer__middle-base">
+                <h2 class="footer__middle-base-text">Dar Feedback</h2>
+                <form action="https://formsubmit.co/nicolas2006giagniorio@gmail.com" class="footer__middle-base-feedback" 
+                   method="POST" >
+                    <input 
+                        type="text"
+                        name="name"
+                        class="footer__middle-base-feedback-input"
+                        placeholder="O que mais te agradou em nossa loja?" required
+                    />
+                    <button type="submit" class="footer__middle-base-feedback-button">Enviar</button>
+                </form>
+            </div>
+
+        </div>
+
+        <div class="footer_right">
+            <div class="footer__right-social">
+                <a class="footer__right-links" href="#"> <img class="footer__right-wpp" src="../assets/wpp.png" alt=""> </a>
+                <a class="footer__right-links" href="#"> <img class="footer__right-insta" src="../assets/insta.png" alt=""> </a>
+                <a class="footer__right-links" href="#"> <img class="footer__right-facebook" src="../assets/facebook.png" alt=""> </a>
+            </div>
+            
+
+        </div>
+    </footer> 
+</body>
+</html>
